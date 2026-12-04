@@ -144,7 +144,7 @@ sudo nginx -t && sudo systemctl reload nginx
    sudo snap install --classic certbot
    sudo ln -s /snap/bin/certbot /usr/bin/certbot
    sudo certbot --nginx
-   sudo certbot renew --dry-run      # 彩排一次续期，跑通就不用管了
+   sudo certbot renew --dry-run      # 彩排一次续期，跑通就不用管了 
    ```
 
 **7. 安全组 / 防火墙**
